@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Аверина С.А. | Преподаватель русского языка и литературы</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <header class="header">
+    <div class="container header__inner">
+      <div class="logo">С.А. Аверина</div>
+      <nav class="nav">
+        <ul class="nav__list">
+          <li><a href="#home">Главная</a></li>
+          <li><a href="#about">О себе</a></li>
+          <li><a href="#courses">Курсы</a></li>
+          <li><a href="#materials">Материалы</a></li>
+          <li><a href="#students">Студентам</a></li> <!-- Новый раздел -->
+          <li><a href="#news">Новости</a></li>
+          <li><a href="#reviews">Отзывы</a></li>     <!-- Новый раздел -->
+          <li><a href="#contact">Контакты</a></li>
+        </ul>
+        <button class="theme-toggle" id="themeToggle">🌙</button>
+        <button class="nav__toggle" id="navToggle">☰</button>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Главная -->
+    <section id="home" class="section hero reveal">
+      <div class="container hero__inner">
+        <div class="hero__content">
+          <h1>Аверина Светлана Александровна</h1>
+          <p class="subtitle">Преподаватель русского языка и литературы</p>
+          <p class="quote">«Язык — это история народа. Язык — это путь цивилизации и культуры…»</p>
+          <a href="#contact" class="btn">Связаться со мной</a>
+        </div>
+        <div class="hero__visual">
+          <svg viewBox="0 0 240 240" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M40 40C40 28 52 20 64 20H176C188 20 200 28 200 40V200C200 212 188 220 176 220H64C52 220 40 212 40 200V40Z" fill="var(--bg-card)" stroke="var(--accent)" stroke-width="4"/>
+            <path d="M120 20V220" stroke="var(--accent)" stroke-width="4"/>
+            <line x1="60" y1="60" x2="100" y2="60" stroke="var(--accent-light)" stroke-width="4" stroke-linecap="round"/>
+            <line x1="60" y1="80" x2="100" y2="80" stroke="var(--accent-light)" stroke-width="4" stroke-linecap="round"/>
+            <line x1="60" y1="100" x2="100" y2="100" stroke="var(--accent-light)" stroke-width="4" stroke-linecap="round"/>
+            <line x1="140" y1="60" x2="180" y2="60" stroke="var(--accent-light)" stroke-width="4" stroke-linecap="round"/>
+            <path d="M130 140C130 140 140 130 160 140C180 150 170 170 160 180C150 190 130 180 130 180Z" fill="var(--accent)" stroke="var(--accent)" stroke-width="4"/>
+            <line x1="130" y1="160" x2="110" y2="200" stroke="var(--accent)" stroke-width="4" stroke-linecap="round"/>
+          </svg>
+        </div>
+      </div>
+    </section>
+
+    <!-- О себе -->
+    <section id="about" class="section reveal">
+      <div class="container">
+        <h2 class="title">О себе</h2>
+        <div class="grid-4">
+          <div class="card">
+            <h3>🎓 Образование</h3>
+            <p>Высшее педагогическое образование (МГПУ)</p>
+          </div>
+          <div class="card">
+            <h3>⏳ Стаж работы</h3>
+            <p>с августа 2000 г. (26 лет)</p>
+          </div>
+          <div class="card">
+            <h3>📚 Специализация</h3>
+            <p>Русский язык, литература, инклюзивное образование</p>
+          </div>
+          <div class="card">
+            <h3>❤️ Кредо</h3>
+            <p>«Помочь каждому ученику найти путь к смыслу»</p>
+          </div>
+        </div>
+        <div class="bio-text">
+          <p>Более 25 лет я помогаю студентам постигать красоту и сложность русского языка. Активно участвую в экспертной работе региональных чемпионатов профессионального мастерства «Абилимпикс», разрабатываю методические пособия для коллег и веду просветительскую деятельность.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Курсы (Расширено) -->
+    <section id="courses" class="section bg-alt reveal">
+      <div class="container">
+        <h2 class="title">Преподаваемые курсы</h2>
+        <div class="grid-2">
+          <article class="card">
+            <div class="card__icon"></div>
+            <h3>Подготовка экспертов «Абилимпикс»</h3>
+            <p>Национальный чемпионат по проф. мастерству среди инвалидов и лиц с ОВЗ. Методология оценки компетенций.</p>
+          </article>
+          <article class="card">
+            <div class="card__icon"></div>
+            <h3>Инклюзивное образование</h3>
+            <p>Организация обучения инвалидов и лиц с ОВЗ в условиях профессиональной образовательной организации.</p>
+          </article>
+          <article class="card"> <!-- Новый курс -->
+            <div class="card__icon">📝</div>
+            <h3>Риторика и культура речи</h3>
+            <p>Развитие навыков публичных выступлений, делового общения и аргументации для студентов.</p>
+          </article>
+          <article class="card"> <!-- Новый курс -->
+            <div class="card__icon"></div>
+            <h3>Основы литературоведения</h3>
+            <p>Анализ классических произведений, работа с первоисточниками, подготовка к сочинениям.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Методические материалы -->
+    <section id="materials" class="section reveal">
+      <div class="container">
+        <h2 class="title">Методические материалы</h2>
+        <p style="color: var(--text-light); margin-bottom: 40px;">Справочные материалы по русскому языку для студентов и преподавателей. Нажмите «Скачать», чтобы получить файл.</p>
+        
+        <h3 style="margin: 30px 0 20px; color: var(--accent);">📚 Орфография: приставки и корни</h3>
+        <div class="links-grid">
+          <div class="link-card">
+            <span class="link-card__title">Приставки ПРЕ и ПРИ</span>
+            <span class="link-card__desc">Таблица правописания приставок</span>
+            <a href="files/орфография, приставки и корни/ПРЕ и ПРИ слова.pdf" download class="btn-small">Скачать PDF</a>
+          </div>
+          <div class="link-card">
+            <span class="link-card__title">Правописание приставок</span>
+            <span class="link-card__desc">Неизменяемые и изменяемые приставки</span>
+            <a href="files/орфография, приставки и корни/Приставки.pdf" download class="btn-small">Скачать PDF</a>
+          </div>
+          <div class="link-card">
+            <span class="link-card__title">Чередующиеся гласные в корне</span>
+            <span class="link-card__desc">Правила и исключения</span>
+            <a href="files/орфография, приставки и корни/Чередующиеся гласные.pdf" download class="btn-small">Скачать PDF</a>
+          </div>
+          <div class="link-card">
+            <span class="link-card__title">Сложные слова</span>
+            <span class="link-card__desc">Соединительные гласные, слитное/раздельное написание</span>
+            <a href="files/орфография, приставки и корни/Сложные слова.pdf" download class="btn-small">Скачать PDF</a>
+          </div>
+          <div class="link-card">
+            <span class="link-card__title">Ы-И после Ц. Окончания сущ.</span>
+            <span class="link-card__desc">Правописание окончаний</span>
+            <a href="files/орфография, приставки и корни/Ы-И после Ц Окончания сущ.pdf" download class="btn-small">Скачать PDF</a>
+          </div>
+          <div class="link-card">
+            <span class="link-card__title">Суффиксы -ЧИК/-ЩИК</span>
+            <span class="link-card__desc">Правила написания</span>
+            <a href="files/орфография, приставки и корни/чик-щик.pdf" download class="btn-small">Скачать PDF</a>
+          </div>
+        </div>
+
+        <h3 style="margin: 40px 0 20px; color: var(--accent);">✍️ Суффиксы и окончания</h3>
+        <div class="links-grid">
+          <div class="link-card">
+            <span class="link-card__title">Суффиксы причастий</span>
+            <span class="link-card__desc">Правописание суффиксов причастий</span>
+            <a href="files/суффиксы и окончания/Суффиксы причастий.pdf" download class="btn-small">Скачать PDF</a>
+          </div>
+          <div class="link-card">
+            <span class="link-card__title">Суффиксы глаголов</span>
+            <span class="link-card__desc">Суффиксы глаголов и глагольных форм</span>
+            <a href="files/суффиксы и окончания/Суффиксы глаголов и глаг форм.pdf" download class="btn-small">Скачать PDF</a>
+          </div>
+        </div>
+
+        <h3 style="margin: 40px 0 20px; color: var(--accent);">📝 Пунктуация и части речи</h3>
+        <div class="links-grid">
+          <div class="link-card">
+            <span class="link-card__title">Тире между подлежащим и сказуемым</span>
+            <span class="link-card__desc">Правила постановки тире</span>
+            <a href="files/пунктуация и части речи/Тире между подлежащим и сказуемым.pdf" download class="btn-small">Скачать PDF</a>
+          </div>
+          <div class="link-card">
+            <span class="link-card__title">Обособленные члены предложения</span>
+            <span class="link-card__desc">Понятие об обособлении</span>
+            <a href="files/пунктуация и части речи/Обособленные члены.pdf" download class="btn-small">Скачать PDF</a>
+          </div>
+          <div class="link-card">
+            <span class="link-card__title">Обособление обстоятельств</span>
+            <span class="link-card__desc">Деепричастные обороты</span>
+            <a href="files/пунктуация и части речи/Обособление обстоятельств.pdf" download class="btn-small">Скачать PDF</a>
+          </div>
+          <div class="link-card">
+            <span class="link-card__title">Однородные члены и обращения</span>
+            <span class="link-card__desc">Знаки препинания</span>
+            <a href="files/пунктуация и части речи/Однородные члены предложения и обращения.pdf" download class="btn-small">Скачать PDF</a>
+          </div>
+          <div class="link-card">
+            <span class="link-card__title">Служебные части речи</span>
+            <span class="link-card__desc">Предлоги, союзы, частицы</span>
+            <a href="files/пунктуация и части речи/Служебные части речи.pdf" download class="btn-small">Скачать PDF</a>
+          </div>
+          <div class="link-card">
+            <span class="link-card__title">Союз</span>
+            <span class="link-card__desc">Классификация и правописание</span>
+            <a href="files/пунктуация и части речи/Союз.pdf" download class="btn-small">Скачать PDF</a>
+          </div>
+          <div class="link-card">
+            <span class="link-card__title">Частица</span>
+            <span class="link-card__desc">Разряды и правописание</span>
+            <a href="files/пунктуация и части речи/Частица.pdf" download class="btn-small">Скачать PDF</a>
+          </div>
+          <div class="link-card">
+            <span class="link-card__title">Числительные и местоимения</span>
+            <span class="link-card__desc">Правописание</span>
+            <a href="files/пунктуация и части речи/Числительные и местоимения.pdf" download class="btn-small">Скачать PDF</a>
+          </div>
+          <div class="link-card">
+            <span class="link-card__title">Ь и Ъ знаки</span>
+            <span class="link-card__desc">Разделительные и смягчающие</span>
+            <a href="files/пунктуация и части речи/Ь и Ъ знак.pdf" download class="btn-small">Скачать PDF</a>
+          </div>
+          <div class="link-card">
+            <span class="link-card__title">Причастие</span>
+            <span class="link-card__desc">Образование и правописание</span>
+            <a href="files/пунктуация и части речи/Причастие.pdf" download class="btn-small">Скачать PDF</a>
+          </div>
+          <div class="link-card">
+            <span class="link-card__title">Глагол (таблица)</span>
+            <span class="link-card__desc">Времена, наклонения, спряжения</span>
+            <a href="files/пунктуация и части речи/ГЛАГОЛ.docx" download class="btn-small">Скачать DOCX</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Отзывы (Новый раздел) -->
+    <section id="reviews" class="section bg-alt reveal">
+      <div class="container">
+        <h2 class="title">Отзывы</h2>
+        <div class="grid-2">
+          <div class="card review-card">
+            <p class="review-text">«Светлана Александровна — замечательный преподаватель. Благодаря ей я полюбил литературу и сдал ЕГЭ на отлично.»</p>
+            <p class="review-author">— Иван Петров, выпускник 2023</p>
+          </div>
+          <div class="card review-card">
+            <p class="review-text">«Очень глубокие и интересные лекции. Материалы на сайте всегда актуальны и помогают при подготовке.»</p>
+            <p class="review-author">— Мария С., студентка 2 курса</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Контакты -->
+    <section id="contact" class="section reveal">
+      <div class="container">
+        <h2 class="title">Контакты</h2>
+        <div class="contact-grid">
+          <div class="contact-info">
+            <p><strong>Email:</strong> averina.sa@example.ru</p>
+            <p><strong>Телефон:</strong> +7 (999) 000-00-00</p>
+            <p><strong>Соцсети:</strong> <a href="#">Telegram</a>, <a href="#">ВКонтакте</a></p>
+          </div>
+          <form class="form" id="contactForm">
+            <input type="text" placeholder="Ваше имя" required>
+            <input type="email" placeholder="Ваш Email" required>
+            <textarea placeholder="Сообщение" rows="4" required></textarea>
+            <button type="submit" class="btn">Отправить</button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>© 2024 Аверина С.А. Сайт-визитка (УП 05)</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
